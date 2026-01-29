@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Napoleón Bonaparte</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Libre+Baskerville&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      background:#e6dcc6;
+      font-family:'Libre Baskerville', serif;
+      color:#2a1b0f;
+    }
+
+    /* CONTENEDOR PRINCIPAL */
+    .wrapper{
+      max-width:1100px;
+      margin:auto;
+      padding:40px;
+      background:#f7f0dc;
+      box-shadow:0 0 40px rgba(0,0,0,.25);
+    }
+
+    /* ENCABEZADO */
+    header{
+      display:grid;
+      grid-template-columns:2fr 3fr;
+      gap:30px;
+      margin-bottom:50px;
+      align-items:center;
+    }
+
+    .titulo h1{
+      font-family:'Cinzel', serif;
+      font-size:42px;
+      margin:0 0 15px 0;
+      letter-spacing:2px;
+    }
+
+    .titulo p{
+      font-size:16px;
+      line-height:1.6;
+    }
+
+    .hero{
+      border:3px solid #2a1b0f;
+      height:160px;
+      background:#f3ead2;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .hero img{
+      max-height:150px;
+      max-width:100%;
+      object-fit:contain;
+    }
+
+    /* NAVEGACIÓN */
+    nav{
+      display:flex;
+      justify-content:space-between;
+      margin:50px 0;
+      border-top:2px solid #2a1b0f;
+      border-bottom:2px solid #2a1b0f;
+      padding:20px 0;
+      font-family:'Cinzel', serif;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#2a1b0f;
+      font-size:18px;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    /* SECCIONES */
+    section{display:none;}
+    section.activa{display:block;}
+
+    /* BLOQUES MODERNOS ANTIGUOS */
+    .bloques{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:25px;
+      margin:40px 0;
+    }
+
+    .bloque{
+      border:2px solid #2a1b0f;
+      padding:20px;
+      min-height:120px;
+      background:#efe5c8;
+    }
+
+    /* CONTENIDO PRINCIPAL */
+    .contenido{
+      display:grid;
+      grid-template-columns:1fr 2fr;
+      gap:40px;
+      margin-top:40px;
+    }
+
+    .imagen{
+      border:3px solid #2a1b0f;
+      height:300px;
+      background:#d8c9a3;
+    }
+
+    .texto p{
+      line-height:1.7;
+      font-size:17px;
+      margin-bottom:15px;
+    }
+
+    footer{
+      text-align:center;
+      margin-top:60px;
+      font-size:14px;
+      opacity:.8;
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <header>
+    <div class="titulo">
+      <h1>Napoleón Bonaparte</h1>
+      <p>General, estadista y emperador francés que transformó Europa a comienzos del siglo XIX mediante la guerra, la ley y la ambición.</p>
+    </div>
+    <div class="hero">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Imperial_Coat_of_Arms_of_France_%281804-1815%29.svg" alt="Escudo Imperial de Francia">
+    </div>
+  </header>
+
+  <section class="activa">
+    <h2>Documento audiovisual</h2>
+    <p>El siguiente material audiovisual complementa el contenido histórico presentado, ofreciendo una visión narrativa y visual del período napoleónico.</p>
+    <video controls style="width:100%; border:3px solid #2a1b0f; margin-top:20px;">
+      <source src="MindVideo_20260122110648_119.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </section>
+
+  <nav>
+    <a href="#" onclick="mostrar('napoleon')">Napoleón</a>
+    <a href="#" onclick="mostrar('guerras')">Guerras</a>
+    <a href="#" onclick="mostrar('paises')">Países</a>
+  </nav>
+
+  <section id="napoleon" class="activa">
+    <div class="bloques">
+      <div class="bloque">
+        <h3>Orígenes</h3>
+        <p>Nacido en Córcega en 1769, Napoleón se formó en academias militares francesas y destacó por su disciplina y ambición.</p>
+      </div>
+      <div class="bloque">
+        <h3>Ascenso al poder</h3>
+        <p>Durante la Revolución Francesa ganó prestigio militar, lo que le permitió tomar el poder en 1799.</p>
+      </div>
+      <div class="bloque">
+        <h3>Legado</h3>
+        <p>El Código Napoleónico influyó en los sistemas legales modernos de numerosos países.</p>
+      </div>
+    </div>
+
+    <div class="contenido">
+      <div class="imagen" style="background:none; display:flex; align-items:center; justify-content:center;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Gros_-_First_Consul_Bonaparte.png/250px-Gros_-_First_Consul_Bonaparte.png" alt="Retrato de Napoleón Bonaparte" style="max-width:100%; max-height:100%; object-fit:contain;"></div>
+      <div class="texto">
+        <p>Napoleón Bonaparte fue uno de los líderes más influyentes y controvertidos de la historia moderna. Su figura marcó profundamente el destino político, militar y social de Europa a comienzos del siglo XIX.</p>
+        <p>Nacido en una familia modesta de la isla de Córcega, demostró desde joven una gran disciplina intelectual y una notable capacidad para el estudio de la estrategia militar y la historia clásica.</p>
+        <p>Durante la Revolución Francesa, Napoleón aprovechó el caos político para ascender rápidamente en el ejército, destacándose por su eficacia y liderazgo en el campo de batalla.</p>
+        <p>En 1804 se proclamó emperador, consolidando un régimen autoritario pero reformista, que buscaba estabilidad tras años de revolución.</p>
+        <p>Sus reformas administrativas, educativas y legales sentaron las bases del Estado moderno en Francia y sirvieron de modelo para muchas naciones.</p>
+        <p>No obstante, su ambición expansionista provocó conflictos constantes que finalmente condujeron a su caída y exilio definitivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guerras">
+    <h2>Batallas Principales</h2>
+    <div class="bloques">
+      <div class="bloque"><h3>Austerlitz (1805)</h3><p>Considerada la mayor victoria de Napoleón, derrotó a Austria y Rusia mediante una brillante estrategia.</p></div>
+      <div class="bloque"><h3>Jena (1806)</h3><p>Victoria decisiva sobre Prusia que consolidó la hegemonía francesa en Europa Central.</p></div>
+      <div class="bloque"><h3>Waterloo (1815)</h3><p>Derrota final frente a una coalición liderada por el Reino Unido y Prusia.</p></div>
+    </div>
+
+    <h2>Generales Destacados</h2>
+    <div class="bloques">
+      <div class="bloque"><h3>Louis-Nicolas Davout</h3><p>Uno de los mariscales más capaces, famoso por no haber sido derrotado en batalla.</p></div>
+      <div class="bloque"><h3>Michel Ney</h3><p>Conocido como “el más valiente de los valientes”, destacó por su coraje en combate.</p></div>
+      <div class="bloque"><h3>Joachim Murat</h3><p>General de caballería reconocido por su audacia y estilo llamativo.</p></div>
+    </div>
+  </section>
+
+  <section id="paises">
+    <h2>Potencias Europeas</h2>
+    <div class="bloques">
+      <div class="bloque"><h3>Francia</h3><p>Potencia dominante bajo el liderazgo de Napoleón.</p></div>
+      <div class="bloque"><h3>Reino Unido</h3><p>Principal enemigo naval y financiero de Francia.</p></div>
+      <div class="bloque"><h3>Rusia</h3><p>Clave en la derrota francesa tras la campaña de 1812.</p></div>
+    </div>
+
+    <h2>Otros Estados</h2>
+    <div class="bloques">
+      <div class="bloque"><h3>Austria</h3><p>Enfrentó repetidas derrotas pero fue parte crucial de las coaliciones.</p></div>
+      <div class="bloque"><h3>Prusia</h3><p>Derrotada inicialmente, luego clave en Waterloo.</p></div>
+      <div class="bloque"><h3>España y Portugal</h3><p>Escenario de la Guerra de la Independencia contra Francia.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    Documento histórico — Estética clásica contemporánea
+  </footer>
+
+</div>
+
+<script>
+  function mostrar(id){
+    document.querySelectorAll('section').forEach(s=>s.classList.remove('activa'));
+    document.getElementById(id).classList.add('activa');
+  }
+</script>
+
+</body>
+</html>
